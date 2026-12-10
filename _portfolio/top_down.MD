@@ -50,6 +50,7 @@ Top-down modeling was used to design the four PLA components, as well as a repre
 
 Once I had completed an initial design, hybrid modeling made it easier to visualize the device on Ellie’s wrist and assess its compatibility with the different probes. However, the design’s performance still needed to be validated, as it depended largely on the spring’s resistance and on whether the arms could provide an adequate opening and clamping force for probes of different sizes.
 
+<br>
 
 **Testing and Discussion**
 
@@ -65,6 +66,8 @@ The device seemed to be able to achieve the clamping motion during testing and f
     </td>
   </tr>
 </table>
+
+<br>
 
 **Interactive Fusion 360 Model**
 
@@ -88,6 +91,8 @@ I chose to use powder printing for the form-fitting base piece. Powder printing 
 
 I used the same silicone strap to attach the device to Ellie’s wrist and fit a probe base component around her hand. I then created arms in the two sides of the probe to make a carriage while keeping them wider than the larger probe, in case Ellie was faced with even wider probes in the future. I created loop holes on the left side of the base component with corresponding pins on the right side, then designed a strap that could be threaded through the bottom of the loop holes with adjustable fixation to the corresponding pin (somewhat like an Apple Watch band).
 
+<br>
+
 **Top-Down Modeling**
 
 Top-down modeling was used more explicitly in this iteration. Rather than designing the base to fit Ellie’s hand exactly, I wanted to leave a little extra room so it might be more comfortable. I also considered that her hand, like fingers generally, may swell or contract slightly in humid or cold conditions. Her hand may also have been colder than usual during casting, which could have caused it to shrink. For these reasons, I scaled the hand model up by 105%, making it 5% larger than the original casting.
@@ -95,6 +100,8 @@ Top-down modeling was used more explicitly in this iteration. Rather than design
 I grounded the model of Ellie’s hand and used it to create an offset for the base. To do this, I extruded a box into the hand model, combined the two, and filleted the edges. This gave the top of the base a smooth appearance while allowing the bottom to follow the shape of her hand.
 
 I also used top-down modeling with the larger probe to guide the size of the hand base and side arms, as well as to design the strap so that it would interface well with the base.
+
+<br>
 
 **Testing and Discussion**
 
@@ -122,6 +129,8 @@ I then tested the device on Ellie. She liked that it was form-fitted to her hand
 After testing, I revisited the CAD design. The main weakness of the previous model was the small size of the pins, which caused one to break. I made the pins larger to make them less prone to breaking. To match the larger pins, I also needed to enlarge the holes in the strap. I was concerned that larger holes would weaken the strap by bringing them too close to its edge, so I made the strap wider as well. This meant enlarging the loop holes in the base.
 
 If I were to reprint the straps, I would want to explore using a slightly more durable resin, such as Flexible 80A, and adding texture to the bottom face to help the device hold more securely. I would also want to explore printing the base in Formlabs Biomed Durable Resin, which could address the design’s limitations: it provides some range of motion, can be printed without supports, offers high dimensional accuracy, and is skin- and germicidal-wipe-safe.
+
+<br>
 
 **Interactive Fusion 360 Model**
 
