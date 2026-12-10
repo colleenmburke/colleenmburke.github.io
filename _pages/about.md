@@ -35,7 +35,7 @@ Vanderbilt University
 Colleen has experience with engineering design, digital fabrication, biomedical research, and electronic prototyping.
 
 - **Software:** MATLAB, Arduino IDE, Autodesk Fusion 360, Formlabs PreForm
-- **Fabrication:** Fused Filament Fabrication (FFF), Stereolithography (SLA)
+- **Fabrication:** Fused filament fabrication (FFF), laser cutting, vat photopolymerization (VPP), plastic selective laser sintering (pSLS)
 - **Hardware:** Arduino, electronic prototyping, circuit design, sensors, actuators
 
 ## Presentations
