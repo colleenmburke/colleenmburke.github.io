@@ -42,12 +42,14 @@ I designed the base to seat the torsion spring and connect to a commercial watch
 
 Finally, I designed a lid to cover the spring inside the base and hold the assembly together. The final four components were assembled, with the lid press-fitting into the base for a secure connection.
 
+<br>
 
 **Top-Down Modeling**
 
 Top-down modeling was used to design the four PLA components, as well as a representative spring component (since the exact CAD model was not available). Although the design was not modeled primarily to fit Ellie’s limb or the ultrasound probes exactly, the components were designed using As-Built Joints to ensure compatibility with one another and to make revisions easier through parametric modeling. The geometry of the base and arms was driven by the need to seat the torsion spring and provide a clamping motion around probes of different sizes. The lid was designed to cover the spring and hold the assembly together.
 
 Once I had completed an initial design, hybrid modeling made it easier to visualize the device on Ellie’s wrist and assess its compatibility with the different probes. However, the design’s performance still needed to be validated, as it depended largely on the spring’s resistance and on whether the arms could provide an adequate opening and clamping force for probes of different sizes.
+
 
 **Testing and Discussion**
 
@@ -96,7 +98,7 @@ I also used top-down modeling with the larger probe to guide the size of the han
 
 **Testing and Discussion**
 
-Before testing the device on Ellie, I explored a few different methods for fabricating the custom strap. I initially used Formlabs Flexible 50A resin to print straps that were 1.25 mm thick. I chose resin printing to achieve high dimensional accuracy while allowing the strap to stretch and hold the device securely. When I tested the device with mock probes, the straps tore at the attachment points. To address this, I printed several more straps: one 1.2 mm thick and one 1.8 mm thick, both in TPU 95A, and one 2 mm thick in Flexible 50A resin.
+Before testing the device on Ellie, I explored a few different methods for fabricating the custom strap. I initially used Formlabs Flexible 50A resin to print straps that were 1.25 mm thick. I chose resin printing to achieve high dimensional accuracy while allowing the strap to stretch and hold the device securely. When I tested the device with mock probes, the straps tore at the attachment points. To address this, I printed several more straps: one 1.2 mm thick and one 1.8 mm thick, both in TPU 95A, and one 2 mm thick in Flexible 50A resin (see image below).
 
 I then tested the new straps to see which would fit best. At this point, the base piece had already been powder printed, so I did not have time to remake it. The loop holes in the original design were intended for a strap about 1.3 mm thick, but I wanted to try thicker straps and thought their flexibility might allow them to fit securely. I first tested the 1.2 mm TPU 95A strap and found that it provided a good range of motion and attached securely, so it seemed like a good fit.
 
