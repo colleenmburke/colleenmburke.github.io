@@ -2,8 +2,8 @@
 title: "Ultrasound Probe Holder"
 excerpt: "A custom ultrasound probe holder designed for an ER nurse’s limb difference."
 header:
-  image: /assets/img/hemorrhage_website.png
-  teaser: /assets/img/hemorrhage_electronics.png
+  image: /assets/img/ultrasound_header.jpeg
+  teaser: /assets/img/ultrasound_header.jpeg
    
 ---
 
