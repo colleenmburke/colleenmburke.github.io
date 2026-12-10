@@ -11,6 +11,8 @@ header:
 
 This project focuses on the design and fabrication of an ultrasound probe holder for Ellie, a Vanderbilt ER nurse with a limb difference in her right hand. Top-down modeling was used to design the probe holder around Ellie’s limb, in conjunction with models of two different ultrasound probes.
 
+<br>
+
 ## Introduction and Need
 
 Ellie, an ER nurse at Vanderbilt, requested a custom ultrasound probe holder adapted to her limb difference. She uses her left hand to guide a wire or needle while holding the probe in her right hand. Currently, she typically tapes the ultrasound probe to her wrist, which has several limitations: the probe is not adequately secured to her wrist, it takes time to apply and set up, and does not provide a professional appearance. A more permanent solution could improve her ability to perform ultrasounds.
@@ -22,6 +24,8 @@ Design requirements for the solution included:
 -	Allows for probe insertion with ultrasound cord attached to the top
 
 Before design work began, Ellie’s limb was cast in plaster and imaged to create a 3D scan of her arm. The two ultrasound probes she uses were modeled in CAD based on images of each probe. These three models were to drive a hybrid design in Fusion 360.
+
+<br>
 
 ## Iteration 1
 **Design**
@@ -81,6 +85,8 @@ The interactive Fusion 360 model of the first iteration is embedded below:
         mozallowfullscreen="true"
         frameborder="0">
 </iframe>
+
+<br>
 
 ## Iteration 2
 **Design**
