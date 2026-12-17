@@ -22,7 +22,7 @@ Generative design is generally accomplished by importing an assembly into Fusion
 
 ## Design
 
-Preserved geometries selected in the assembly included: the pivot cup, the ends of each axle, small circular regions offset ~2mm around each of the 5 holes on the motor mounting plate, and a 1mm thick flat region on either side of the kingpin cutout facing the TPU bushings. I chose to preserve only a thin region around the kingpin (rather than the full thickness) since a flat seating surface is required on either face, but the material in between doesn't need to be locked — generative design would naturally build adequate strength there on its own.
+Preserved geometries selected in the assembly included: the pivot cup, the ends of each axle, small circular regions offset ~2mm around each of the 5 holes on the motor mounting plate, and a 1mm thick flat region on either side of the kingpin cutout facing the TPU bushings. I chose to preserve only a thin region around the kingpin (rather than the full thickness) since a flat seating surface is required on either face, but the material in between doesn't need to be locked - generative design would naturally build adequate strength there on its own.
 
 Obstacle geometries selected included all other components outside of the existing truck and motor mounting plate. Obstacle bodies were also added where the wheel attaches to the axle, to prevent compression of the ball bearing raceways; around the mounting bolt locations, to allow clearance for inserting and tightening screws; around the motor pulley and wheel pulley, to prevent material from forming inside the belt loop and blocking rotation; and around the full axle, starting from where the preserve geometry begins.
 
@@ -31,18 +31,18 @@ Applying the correct load cases was critical to ensure the design could support 
 | Name of Force | Magnitude | Location | Rationale |
 |---|---|---|---|
 | Rider and Board Weight | 220 N, Z direction | End of each axle | Assuming ~70 kg rider + ~20 kg for cargo/board components ≈ 900 N total. Split across 2 trucks → 450 N/truck, split across 2 axle ends → ~220 N per axle end |
-| Impact Shock | 450 N, Z direction | End of each axle | Represents landing an ollie, hitting a pothole, or other hard impact — estimated at ~3× normal rider weight. 3× of 900 N = 2700 N total; since rider weight (900 N) is already applied, an additional 1800 N is needed, split across 2 trucks and 2 axle ends → ~450 N per axle end. Together with rider weight, this represents the full peak landing force (not two independent events happening at once) |
+| Impact Shock | 450 N, Z direction | End of each axle | Represents landing an ollie, hitting a pothole, or other hard impact - estimated at ~3× normal rider weight. 3× of 900 N = 2700 N total; since rider weight (900 N) is already applied, an additional 1800 N is needed, split across 2 trucks and 2 axle ends → ~450 N per axle end. Together with rider weight, this represents the full peak landing force (not two independent events happening at once) |
 | Motor Weight | 8 N, Z direction | Center of mass of motor (remote force, offset from mounting plate) | Motor weighs ~0.86 kg → ~8 N downward force from gravity |
 | Acceleration and Braking Load | 150 N, Y direction | End of each axle | Assuming μ ≈ 0.7 (rubber on pavement) and N ≈ 220 N per axle → ~150 N to represent peak force during hard braking or acceleration |
 | Carving Load | 150 N, Y direction | End of each axle | Assuming μ ≈ 0.7 (rubber on pavement) and N ≈ 220 N per axle → ~150 N to represent maximum grip force during a hard carve or turn |
 | Belt Tension | 1000 N, X direction | Center of small gear attached to motor (remote force offset from center of motor mounting plate) | The belt is required to transmit 8 Nm of motor torque through a 16mm radius pulley, resulting in a force of about 500 N. It was then doubled to account for the belt pulling on the motor on both the top and bottom faces, which was equivalent to one 1000 N force applied in the middle |
-| Motor Torque | -8 Nm, X direction | Center of small gear attached to motor (remote moment offset from center of motor mounting plate) | Per the Flipsky 6374 datasheet, max torque = 8 Nm. Applied as the reaction moment the mount must resist as the motor spins the wheel — the mount should stop the motor housing from counter-rotating |
+| Motor Torque | -8 Nm, X direction | Center of small gear attached to motor (remote moment offset from center of motor mounting plate) | Per the Flipsky 6374 datasheet, max torque = 8 Nm. Applied as the reaction moment the mount must resist as the motor spins the wheel - the mount should stop the motor housing from counter-rotating |
 
 After defining geometry and loads, AlSi10Mg and 17-4 PH were both selected as study materials and the design was generated. I had to re-run the study several times, since reviewing each result revealed something I had missed or needed to adjust. To check for interference before printing, the generated bodies were converted to meshes, imported into a fresh assembly, and checked against the surrounding components using Fusion's Interference tool.
 
 ## Discussion
 
-After generating the study, the AlSi10Mg and 17-4 PH outcomes were compared. The 17-4 PH model was ultimately selected for printing — it was noticeably smoother and thinner, since the material is roughly 5× stronger than AlSi10Mg, resulting in significantly less material along the load path connecting the preserved geometries. The AlSi10Mg outcome was much bulkier, requiring more material and print time to achieve the same strength. Looking at the stress distribution, the 17-4 PH model showed a more even stress distribution at a safety factor just over 2, while the AlSi10Mg model showed more uneven stress and larger over-built (low-stress/blue) regions.
+After generating the study, the AlSi10Mg and 17-4 PH outcomes were compared. The 17-4 PH model was ultimately selected for printing as it was noticeably smoother and thinner, since the material is roughly 5× stronger than AlSi10Mg, resulting in significantly less material along the load path connecting the preserved geometries. The AlSi10Mg outcome was much bulkier, requiring more material and print time to achieve the same strength. Looking at the stress distribution, the 17-4 PH model showed a more even stress distribution at a safety factor just over 2, while the AlSi10Mg model showed more uneven stress and larger over-built (low-stress/blue) regions.
 
 <table>
   <tr>
@@ -76,9 +76,9 @@ I was able to attach the motor from the back using screws and an Allen key with 
 
 ![Motor rotation on truck gif](/assets/img/truck_motorturning.gif)
 
-When removing the model, I was able to detach the motor and other hardware without issue. However, pulling the hanger off the kingpin required much more force than expected due to the same clearance problem, and this cracked a small line along the flat bushing seat. Despite the crack, the part still functioned — I was able to reinstall and remove it again afterward.
+When removing the model, I was able to detach the motor and other hardware without issue. However, pulling the hanger off the kingpin required much more force than expected due to the same clearance problem, and this cracked a small line along the flat bushing seat. Despite the crack, the part still functioned and I was able to reinstall and remove it again afterward.
 
-I believe most of these issues came from not using the offset obstacle geometry tool for the kingpin region, and from not fully understanding how a skateboard truck physically assembles before modeling it. Since I hadn't assembled one before, I didn't anticipate that material on the underside of the kingpin connection could interfere with the bushing during installation. I also built new bodies manually instead of using the offset obstacle tool each time, which likely would have produced better clearance more efficiently. After identifying these issues, I went back, made the corrections, and re-ran the study — though I wasn't able to print a second iteration, the updated models shown reflect these improvements and would likely have performed better during assembly testing.
+I believe most of these issues came from not using the offset obstacle geometry tool for the kingpin region, and from not fully understanding how a skateboard truck physically assembles before modeling it. Since I hadn't assembled one before, I didn't anticipate that material on the underside of the kingpin connection could interfere with the bushing during installation. I also built new bodies manually instead of using the offset obstacle tool each time, which likely would have produced better clearance more efficiently. After identifying these issues, I went back, made corrections, and re-ran the study. Though I wasn't able to print a second iteration, the updated models shown reflect these improvements and would likely have performed better during assembly testing.
 
 Overall, I think generative design is most valuable when minimizing mass or maximizing stiffness is a high priority, when you deeply understand the motion and loads the part will experience, and when you have a complete assembly to check the result against. Without that context, generative design takes considerably longer than a manual design process, often requiring several iterations to catch issues a more experienced designer would anticipate upfront. Even so, it's a powerful tool, and I can see clear value in automotive and aerospace applications where weight and part consolidation directly translate into performance and cost savings.
 
@@ -96,7 +96,8 @@ The interactive Fusion 360 model of the completed longboard assemlbly with print
         frameborder="0">
 </iframe>
 
-The interactive Fusion 360 model of the standalnoe revised 17-PH model is included below:
+
+The interactive Fusion 360 model of the standalone revised 17-PH model is included below:
 
 <iframe src="https://a360.co/3WAI31i"
         width="800"
@@ -107,7 +108,8 @@ The interactive Fusion 360 model of the standalnoe revised 17-PH model is includ
         frameborder="0">
 </iframe>
 
-Finally, the interactive Fusion 360 model of the standalnoe revised AlSi10Mg model is included below:
+
+Finally, the interactive Fusion 360 model of the standalone revised AlSi10Mg model is included below:
 
 <iframe src="https://a360.co/4lVKxBy"
         width="800"
