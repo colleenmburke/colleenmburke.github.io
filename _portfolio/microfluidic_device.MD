@@ -70,8 +70,8 @@ The current design parameters are shown below with a drawing of the critical par
 | Wide section length | 20 mm |
 | Narrow section width | 3.177 mm |
 | Wide section width | 5.177 mm |
-| Resistance of enhanced segment | 6.91 $\frac{\text{Pa} \cdot \text{s}}{\text{mm}^3}$ |
-| Resistance of sink segment | 2.54 $\frac{\text{Pa} \cdot \text{s}}{\text{mm}^3}$ |
+| Resistance of enhanced segment | 6.91 Pa * s/mm^3 |
+| Resistance of sink segment | 2.54 Pa * s/mm^3 |
 | Ratio of resistances (Re/Rs) | 2.721 |
 
 ## Instructions
@@ -101,7 +101,7 @@ There are some important considerations in this process. First, the mold must be
 
 ## Discussion
 
-Resin printing is used for microfluidics for multiple reasons. The most compelling reason is that resin printing can create details with small features and high dimensional accuracy. The minimum feature size of the Formlabs Form 4 printer is 50 um, but other printers can achieve even smaller features. This is crucial for microfluidics devices, which can have complex internal networks and weaves. Another reason for using resin printing in microfluidics is that it allows for optical clarity. Printing using transparent filaments allows researchers to visually monitor fluid flow and particle sorting through the device, which fosters a better understanding of device functionality outside of simply measuring particle inflow and outflow. Finally, resin printing is capable of producing non-porous and watertight devices, which are ideal for fluid containment. Since microfluidic devices are generally small, the high cost of resin printing is somewhat less significant.
+Resin printing is used for microfluidics for multiple reasons. The most compelling reason is that resin printing can create details with small features and high dimensional accuracy. The minimum feature size of the Formlabs Form 4 printer is 50 µm, but other printers can achieve even smaller features. This is crucial for microfluidics devices, which can have complex internal networks and weaves. Another reason for using resin printing in microfluidics is that it allows for optical clarity. Printing using transparent filaments allows researchers to visually monitor fluid flow and particle sorting through the device, which fosters a better understanding of device functionality outside of simply measuring particle inflow and outflow. Finally, resin printing is capable of producing non-porous and watertight devices, which are ideal for fluid containment. Since microfluidic devices are generally small, the high cost of resin printing is somewhat less significant.
 
 My design is fully parameterized with respect to particle size and related variables, which would make it easy to scale up or modify the device to handle other particle sizes. If successful, the design may be further modified to accommodate separation of more than two particle sizes, which may be accomplished via the addition of another snake section.
 
