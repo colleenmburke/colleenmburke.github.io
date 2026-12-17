@@ -72,11 +72,33 @@ I believe most of these issues came from not using the offset obstacle geometry 
 Overall, I think generative design is most valuable when minimizing mass or maximizing stiffness is a high priority, when you deeply understand the motion and loads the part will experience, and when you have a complete assembly to check the result against. Without that context, generative design takes considerably longer than a manual design process, often requiring several iterations to catch issues a more experienced designer would anticipate upfront. Even so, it's a powerful tool, and I can see clear value in automotive and aerospace applications where weight and part consolidation directly translate into performance and cost savings.
 
 
-## Interactive Fusion 360 Model
+## Interactive Fusion 360 Models
 
 The interactive Fusion 360 model of the completed longboard assemlbly with printed 17-PH model is included below:
 
 <iframe src="https://a360.co/4AsCVdC"
+        width="800"
+        height="600"
+        allowfullscreen="true"
+        webkitallowfullscreen="true"
+        mozallowfullscreen="true"
+        frameborder="0">
+</iframe>
+
+The interactive Fusion 360 model of the standalnoe revised 17-PH model is included below:
+
+<iframe src="https://a360.co/3WAI31i"
+        width="800"
+        height="600"
+        allowfullscreen="true"
+        webkitallowfullscreen="true"
+        mozallowfullscreen="true"
+        frameborder="0">
+</iframe>
+
+Finally, the interactive Fusion 360 model of the standalnoe revised AlSi10Mg model is included below:
+
+<iframe src="https://a360.co/4lVKxBy"
         width="800"
         height="600"
         allowfullscreen="true"
