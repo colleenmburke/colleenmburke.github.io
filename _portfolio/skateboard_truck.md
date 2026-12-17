@@ -8,7 +8,7 @@ header:
 
 ## Project Overview
 
-Generative Design in Fusion 360 is an AI-based tool that generates CAD models to achieve manufacturing goals (like minimizing weight or maximizing stiffness) based on user-defined parameters and guidelines. In this project, Fusion 360 was used to combine a skateboard truck, or the T-shaped metal assembly on the bottom of a skateboard that holds the wheels, with an integrated motor mount while minimizing overall weight.
+Generative design in Fusion 360 is an AI-based tool that generates CAD models to achieve manufacturing goals (like minimizing weight or maximizing stiffness) based on user-defined parameters and guidelines. In this project, Fusion 360 was used to combine a skateboard truck, or the T-shaped metal assembly on the bottom of a skateboard that holds the wheels, with an integrated motor mount while minimizing overall weight.
 
 ### Introduction
 
@@ -74,9 +74,9 @@ Overall, I think generative design is most valuable when minimizing mass or maxi
 
 ## Interactive Fusion 360 Model
 
-The interactive Fusion 360 model of the assembly is embedded below:
+The interactive Fusion 360 model of the completed longboard assemlbly with printed 17-PH model is included below:
 
-<iframe src="https://a360.co/4rwYo26"
+<iframe src="https://a360.co/4AsCVdC"
         width="800"
         height="600"
         allowfullscreen="true"
