@@ -52,7 +52,7 @@ I then printed the 17-4 PH model, cleaned it, and tested it on the skateboard.
       <img src="/assets/img/truck_standalone.jpeg" alt="Standalone printed skateboard truck" width="500">
     </td>
     <td align="center">
-      <img src="/assets/img/truck_onskateboard.png" alt="Printed skateboard truck attached to board" width="400">
+      <img src="/assets/img/truck_onskateboard.jpeg" alt="Printed skateboard truck attached to board" width="400">
     </td>
   </tr>
 </table>
