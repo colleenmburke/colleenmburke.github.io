@@ -47,7 +47,7 @@ After generating the study, the AlSi10Mg and 17-4 PH outcomes were compared. The
 <table>
   <tr>
     <td align="center">
-      <img src="/assets/img/17-PH_stress.png" alt="Stress distribution on 17-PH model" width="450">
+      <img src="/assets/img/17PH_stress.png" alt="Stress distribution on 17-PH model" width="450">
     </td>
     <td align="center">
       <img src="/assets/img/AlSi10Mg_stress.png" alt="Stress distribution on AlSi10Mg model" width="450">
