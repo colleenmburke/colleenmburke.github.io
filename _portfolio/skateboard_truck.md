@@ -85,7 +85,7 @@ Overall, I think generative design is most valuable when minimizing mass or maxi
 
 ## Interactive Fusion 360 Models
 
-The interactive Fusion 360 model of the completed longboard assemlbly with printed 17-PH model is included below:
+The interactive Fusion 360 model of the completed longboard assembly with printed 17-PH model is included below:
 
 <iframe src="https://a360.co/4AsCVdC"
         width="800"
