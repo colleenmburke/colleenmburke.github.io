@@ -2,8 +2,8 @@
 title: "Microfluidic Device"
 excerpt: "Enhanced pinch flow fractionation device for particle separation."
 header:
-  image: /assets/img/pliers_final.jpeg
-  teaser: /assets/img/final_pliers_w_inserts.jpeg
+  image: /assets/img/microfluidic_mold.jpeg
+  teaser: /assets/img/microfluidic_mold.jpeg
 ---
 
 ## Project Overview
@@ -78,22 +78,22 @@ The current design parameters are shown below with a drawing of the critical par
 
 The overall steps for creating a microfluidic device with resin printing are:
 
-1. Design the mold in CAD.
-2. Resin print the mold.
-3. Post-process the mold.
-4. Cast PDMS over the mold.
-5. Cure the PDMS.
-6. Remove the PDMS replica.
+1) Design the mold in CAD.
+2) Resin print the mold.
+3) Post-process the mold.
+4) Cast PDMS over the mold.
+5) Cure the PDMS.
+6) Remove the PDMS replica.
 
 ![Image of microfluidic device](/assets/img/microfluidic_mold.jpeg)
 
-7. Bond the PDMS to a glass slide.
+7) Bond the PDMS to a glass slide.
 
 ![Plasma treatment of PDMS microfluidic device](/assets/img/Plasma-Treating-Image.jpg)
 
-8. Connect tubing to the inlet and outlet ports.
-9. Prime the device.
-10. Test particle separation.
+8) Connect tubing to the inlet and outlet ports.
+9) Prime the device.
+10) Test particle separation.
 
 ![Microfluidic device testing setup](/assets/img/microfluidic_testingsetup.jpeg)
 
@@ -115,7 +115,7 @@ Ultimately, I think this design further supports the theory that decreasing chan
 
 An unexpected lesson from the testing of the device was also that both the inlet and outlet flow rates/fractions played a more significant role than I thought they would. While this may not be the case in an ideal device, I would be curious to know if there is a more iterative or robust way to determine the optimal flow rates. If we had the technology to count the number of particles, either as they pass through outlet ports or in some type of collected solution, the syringe pumps could potentially iterate through various combinations of flows to determine the optimal parameters for particle separation.
 
-The full Youtube video of the test can be seen here: https://www.youtube.com/watch?v=KPsM__n5tN8.
+The full Youtube video of the test can be seen [here](https://www.youtube.com/watch?v=KPsM__n5tN8).
 
 ## References
 1.	Liu L, Lu BW, Wang XY, Fan LL, Wang JC, Zhao L. Multimodal particle separation via negative pressure-based pinch flow fractionation. Separation and Purification Technology. 2026 Nov 16;414:139709. doi:10.1016/j.seppur.2026.139709
