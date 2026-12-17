@@ -46,10 +46,16 @@ After generating the study, the AlSi10Mg and 17-4 PH outcomes were compared. The
 
 I then printed the 17-4 PH model, cleaned it, and tested it on the skateboard. 
 
-<p float="left">
-  <img src="truck_standalone.jpeg" width="450" />
-  <img src="truck_onskateboard.png" width="350" />
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <img src="/assets/img/truck_standalone.jpeg" alt="Standalone printed skateboard truck" width="500">
+    </td>
+    <td align="center">
+      <img src="/assets/img/truck_onskateboard.png" alt="Printed skateboard truck attached to board" width="400">
+    </td>
+  </tr>
+</table>
 
 When installing it, I found the pivot cup fit correctly, but I hadn't allowed enough clearance to rotate the hanger around the bottom TPU bushing. I was able to apply enough force to compress the bushing slightly and slide the hanger on, but the resulting material buildup near the bushing seat meant the truck could only turn freely to the left while turning right was somewhat restricted.
 
