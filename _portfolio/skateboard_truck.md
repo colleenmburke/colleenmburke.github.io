@@ -2,8 +2,8 @@
 title: "Generative Design Skateboard Truck"
 excerpt: "Lightweight generative design truck hanger with integrated motor mount."
 header:
-  image: /assets/img/pliers_final.jpeg
-  teaser: /assets/img/final_pliers_w_inserts.jpeg
+  image: /assets/img/truck_standalone.jpeg
+  teaser: /assets/img/truck_standalone.jpeg
 ---
 
 ## Project Overview
@@ -44,9 +44,20 @@ After defining geometry and loads, AlSi10Mg and 17-4 PH were both selected as st
 
 After generating the study, the AlSi10Mg and 17-4 PH outcomes were compared. The 17-4 PH model was ultimately selected for printing — it was noticeably smoother and thinner, since the material is roughly 5× stronger than AlSi10Mg, resulting in significantly less material along the load path connecting the preserved geometries. The AlSi10Mg outcome was much bulkier, requiring more material and print time to achieve the same strength. Looking at the stress distribution, the 17-4 PH model showed a more even stress distribution at a safety factor just over 2, while the AlSi10Mg model showed more uneven stress and larger over-built (low-stress/blue) regions.
 
-I then printed the 17-4 PH model, cleaned it, and tested it on the skateboard. When installing it, I found the pivot cup fit correctly, but I hadn't allowed enough clearance to rotate the hanger around the bottom TPU bushing. I was able to apply enough force to compress the bushing slightly and slide the hanger on, but the resulting material buildup near the bushing seat meant the truck could only turn freely to the left while turning right was somewhat restricted.
+I then printed the 17-4 PH model, cleaned it, and tested it on the skateboard. 
+
+<p float="left">
+  <img src="truck_standalone.jpeg" width="450" />
+  <img src="truck_onskateboard.png" width="350" />
+</p>
+
+When installing it, I found the pivot cup fit correctly, but I hadn't allowed enough clearance to rotate the hanger around the bottom TPU bushing. I was able to apply enough force to compress the bushing slightly and slide the hanger on, but the resulting material buildup near the bushing seat meant the truck could only turn freely to the left while turning right was somewhat restricted.
+
+![Rotational motion on truck gif](/assets/img/truck_rotating.gif)
 
 I was able to attach the motor from the back using screws and an Allen key with no issues, and I attached the wheel to the axle and stretched the belt around both pulleys successfully, hand-turning the pulley to confirm the belt, pulley, and wheel rotated together.
+
+![Motor rotation on truck gif](/assets/img/truck_motorturning.gif)
 
 When removing the model, I was able to detach the motor and other hardware without issue. However, pulling the hanger off the kingpin required much more force than expected due to the same clearance problem, and this cracked a small line along the flat bushing seat. Despite the crack, the part still functioned — I was able to reinstall and remove it again afterward.
 
