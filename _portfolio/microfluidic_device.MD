@@ -80,6 +80,9 @@ The overall steps for creating a microfluidic device with resin printing are:
 
 1) Design the mold in CAD.
 2) Resin print the mold.
+
+![Image of microfluidic mold](/assets/img/microfluidic_printed.png)
+
 3) Post-process the mold, including coating with parylene.
 4) Cast PDMS over the mold.
 5) Cure the PDMS.
