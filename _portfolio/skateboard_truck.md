@@ -44,15 +44,26 @@ After defining geometry and loads, AlSi10Mg and 17-4 PH were both selected as st
 
 After generating the study, the AlSi10Mg and 17-4 PH outcomes were compared. The 17-4 PH model was ultimately selected for printing — it was noticeably smoother and thinner, since the material is roughly 5× stronger than AlSi10Mg, resulting in significantly less material along the load path connecting the preserved geometries. The AlSi10Mg outcome was much bulkier, requiring more material and print time to achieve the same strength. Looking at the stress distribution, the 17-4 PH model showed a more even stress distribution at a safety factor just over 2, while the AlSi10Mg model showed more uneven stress and larger over-built (low-stress/blue) regions.
 
+<table>
+  <tr>
+    <td align="center">
+      <img src="/assets/img/17-PH_stress.png" alt="Stress distribution on 17-PH model" width="450">
+    </td>
+    <td align="center">
+      <img src="/assets/img/AlSi10Mg_stress.png" alt="Stress distribution on AlSi10Mg model" width="450">
+    </td>
+  </tr>
+</table>
+
 I then printed the 17-4 PH model, cleaned it, and tested it on the skateboard. 
 
 <table>
   <tr>
     <td align="center">
-      <img src="/assets/img/truck_standalone.jpeg" alt="Standalone printed skateboard truck" width="500">
+      <img src="/assets/img/truck_standalone.jpeg" alt="Standalone printed skateboard truck" width="480">
     </td>
     <td align="center">
-      <img src="/assets/img/truck_onskateboard.jpeg" alt="Printed skateboard truck attached to board" width="400">
+      <img src="/assets/img/truck_onskateboard.jpeg" alt="Printed skateboard truck attached to board" width="420">
     </td>
   </tr>
 </table>
