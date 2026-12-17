@@ -30,9 +30,7 @@ I then made additional design choices to maximize the resistance of the enhanced
 
 The remaining choices involved selecting the lengths of the individual narrow and wide enhancing segments. If the sink section is divided into two zones, the sink section beneath the narrow enhancing segment has a lower resistance than the sink section beneath the wide enhancing segment because the narrow enhancing segment has a larger corresponding sink width. To minimize the resistance of the sink section and maximize the resistance of the enhancing segment, the narrow enhancing section should therefore be longer than the wide enhancing section. However, it cannot be too long, since the particles in the enhancing segment need distance to diffuse apart. To balance these requirements, I chose to place the vertical section of the snake halfway along the length of the segment. Finally, I chose to make the snake section 0.3 mm wide to match the pinch size and ensure accurate and consistent printing. I chose to taper the end of the snake closest to the pinch to a point at a 20° angle to help prevent particles from getting stuck on that surface, while rounding the edge to limit bubble formation.
 
-![Dimensioned drawing of microfluidic device](/assets/img/microfluidic_dimensioned.jpeg)
-
-Fnially, I chose to place the outlet ports at 1 mm, 4 mm, and 14 mm from the top of the device. They were placed approximately in the center of their respective regions (small particles, large particles, and buffer) to optimize each flow. The sections leading to the 1 mm outlet ports were tapered to facilitate separation of the particles.
+Finally, I chose to place the outlet ports at 1 mm, 4 mm, and 14 mm from the top of the device. They were placed approximately in the center of their respective regions (small particles, large particles, and buffer) to optimize each flow. The sections leading to the 1 mm outlet ports were tapered to facilitate separation of the particles.
 
 Overall, the experimental variables being most closely observed in this iteration are the position and geometry of the snake segment. These choices deviate from prior iterations and guidance by increasing the length of the narrow section, decreasing the distance of the narrow section from the top of the device, decreasing the channel height so that multiple large particles cannot pass through at once, and tapering the beginning of the snake section. Variables that largely remain unchanged from prior models include the pinch-section size and the distance from the pinch to the snake, which serve as constant variables that may be adjusted later. The exact design of the inlet flows was also not modified, since it was assumed that the particles would be aligned appropriately. The design choices were largely made to maximize Re/Rs and can be compared with other student models who may have prioritized different aspects of the microfluidic device design.
 
@@ -53,7 +51,7 @@ The interactive Fusion 360 model of the assembly is embedded below:
 
 ## Design Parameters
 
-The current design parameters are shown below with a drawing of the critical parameters.
+The design parameters are shown below with a drawing of the critical parameters.
 
 | Parameter | Value |
 |---|---:|
@@ -73,6 +71,8 @@ The current design parameters are shown below with a drawing of the critical par
 | Resistance of enhanced segment | 6.91 Pa * s/mm^3 |
 | Resistance of sink segment | 2.54 Pa * s/mm^3 |
 | Ratio of resistances (Re/Rs) | 2.721 |
+
+![Dimensioned drawing of microfluidic device](/assets/img/microfluidic_dimensioned.jpeg)
 
 ## Instructions
 
