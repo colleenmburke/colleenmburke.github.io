@@ -30,7 +30,7 @@ I then made additional design choices to maximize the resistance of the enhanced
 
 The remaining choices involved selecting the lengths of the individual narrow and wide enhancing segments. If the sink section is divided into two zones, the sink section beneath the narrow enhancing segment has a lower resistance than the sink section beneath the wide enhancing segment because the narrow enhancing segment has a larger corresponding sink width. To minimize the resistance of the sink section and maximize the resistance of the enhancing segment, the narrow enhancing section should therefore be longer than the wide enhancing section. However, it cannot be too long, since the particles in the enhancing segment need distance to diffuse apart. To balance these requirements, I chose to place the vertical section of the snake halfway along the length of the segment. Finally, I chose to make the snake section 0.3 mm wide to match the pinch size and ensure accurate and consistent printing. I chose to taper the end of the snake closest to the pinch to a point at a 20° angle to help prevent particles from getting stuck on that surface, while rounding the edge to limit bubble formation.
 
-[![Dimensioned drawing of microfluidic device](/assets/img/microfluidic_dimensioned.jpeg)]
+![Dimensioned drawing of microfluidic device](/assets/img/microfluidic_dimensioned.jpeg)
 
 Fnially, I chose to place the outlet ports at 1 mm, 4 mm, and 14 mm from the top of the device. They were placed approximately in the center of their respective regions (small particles, large particles, and buffer) to optimize each flow. The sections leading to the 1 mm outlet ports were tapered to facilitate separation of the particles.
 
@@ -84,24 +84,18 @@ The overall steps for creating a microfluidic device with resin printing are:
 4. Cast PDMS over the mold.
 5. Cure the PDMS.
 6. Remove the PDMS replica.
+
+![Image of microfluidic device](/assets/img/microfluidic_mold.jpeg)
+
 7. Bond the PDMS to a glass slide.
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="/assets/img/Plasma-Treating-Image.jpg" alt="Plasma treatment of PDMS microfluidic device" width="600">
-    </td>
-    <td align="center">
-      <img src="/assets/img/microfluidic_mold.jpeg" alt="Image of microfluidic mold" width="400">
-    </td>
-  </tr>
-</table>
+![Plasma treatment of PDMS microfluidic device](/assets/img/Plasma-Treating-Image.jpg)
 
 8. Connect tubing to the inlet and outlet ports.
 9. Prime the device.
 10. Test particle separation.
 
-[![Microfluidic device testing setup](/assets/img/microfluidic_testingsetup.jpeg)]
+![Microfluidic device testing setup](/assets/img/microfluidic_testingsetup.jpeg)
 
 There are some important considerations in this process. First, the mold must be oriented properly in Preform such that the bottom of the mold sits parallel to the build plate since it is the surface associated with the final PDMS bonding surface, which must avoid any roughness to prevent leakage after bonding to glass. Second, the mold must not be over-washed or over-cured, which can decrease dimensional accuracy by absorbing IPA or causing warpage. Finally, the PDMS casting and glass bonding process must proceed with care as to avoid trapping bubbles in the device, which may involve degassing the PDMS mixture multiple times and priming the device before use.
 
@@ -115,7 +109,7 @@ Pinch flow fractionation has been demonstrated to be effective for particles as 
 
 When testing the device, we saw some appropriate separation of the particles, but the device did not perform exceptionally well. The inlet flows were initially set at 0.1 mL/min for the particle solution and 0.9 mL/min for the buffer with outlet flows set at 16% for the small particles, 11% for the large particles, and 73% for the buffer solution (calculated from device outlet port geometry). While we saw some separation, there was a significant number of bubbles trapped in the device, which may have interrupted the expected flow dynamics. The flows were adjusted a few subsequent times, and we saw the best performance with inlet flows of 0.05 mL/min for the particle solution and 0.95 mL/min for the buffer, as seen in the GIF below.
 
-[![Microfluidic device testing gif](/assets/img/Microfluidics_flow.gif)]
+![Microfluidic device testing gif](/assets/img/Microfluidics_flow.gif)
 
 Ultimately, I think this design further supports the theory that decreasing channel height causes excessive bubble production, limiting expected flow patterns. Regardless, I think it was an interesting design and method for reducing the possibility of particle stacking and flow disruption in that way. If I were to revise this design, I would likely move back the start of the snake section (from 7.5 mm to perhaps around 10 mm) to allow for additional particle separation and increase the channel height. 
 
