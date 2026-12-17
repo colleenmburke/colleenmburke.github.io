@@ -80,7 +80,7 @@ The overall steps for creating a microfluidic device with resin printing are:
 
 1) Design the mold in CAD.
 2) Resin print the mold.
-3) Post-process the mold.
+3) Post-process the mold, including coating with parylene.
 4) Cast PDMS over the mold.
 5) Cure the PDMS.
 6) Remove the PDMS replica.
@@ -98,6 +98,8 @@ The overall steps for creating a microfluidic device with resin printing are:
 ![Microfluidic device testing setup](/assets/img/microfluidic_testingsetup.jpeg)
 
 There are some important considerations in this process. First, the mold must be oriented properly in Preform such that the bottom of the mold sits parallel to the build plate since it is the surface associated with the final PDMS bonding surface, which must avoid any roughness to prevent leakage after bonding to glass. Second, the mold must not be over-washed or over-cured, which can decrease dimensional accuracy by absorbing IPA or causing warpage. Finally, the PDMS casting and glass bonding process must proceed with care as to avoid trapping bubbles in the device, which may involve degassing the PDMS mixture multiple times and priming the device before use.
+
+Further, the mold is coated with parylene, an ultra-thin polymer coating, prior to casting the PDMS to create a smooth surface for bonding, to block free radicals from dffusing into the device, and to isolate liquid PDMS. This step is crucial to allow the device to later release easily from the mold, to improve biocompatability for cell culture applications, and to prevent under-curing or tacky regions in the device. 
 
 ## Discussion
 
